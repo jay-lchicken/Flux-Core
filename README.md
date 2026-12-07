@@ -23,12 +23,16 @@ These separate PCBs require me to connect them via jumper wires which are very u
 ## PCB
 <img width="828" height="601" alt="Screenshot 2026-12-07 at 5 34 22 PM" src="https://github.com/user-attachments/assets/8a35e919-e6b5-4c16-b9d3-94b7a6ff8017" />
 This is a render of how the PCB looks like
+
 <img width="952" height="642" alt="Screenshot 2026-12-07 at 5 34 38 PM" src="https://github.com/user-attachments/assets/02c4125b-402b-4b1f-b316-41233154f54f" />
 This is the schematic
+
 <img width="799" height="646" alt="Screenshot 2026-12-07 at 5 34 55 PM" src="https://github.com/user-attachments/assets/cb2968d1-7a43-4583-8089-fc5d939fbcc2" />
 PCB front layer traces
+
 <img width="780" height="631" alt="Screenshot 2026-12-07 at 5 35 04 PM" src="https://github.com/user-attachments/assets/95212de9-82b4-4e9a-ab35-03e3a2bd448a" />
 PCB back layer traces
+
 <img width="150" height="123" alt="Screenshot 2026-12-07 at 5 36 23 PM" src="https://github.com/user-attachments/assets/4040820d-ac55-403c-b9eb-6ce0c8955d78" />
 Fun little easter egg
 
