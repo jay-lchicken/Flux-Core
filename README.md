@@ -14,6 +14,11 @@ These PCBs require me to connect them via jumper wires which are very unreliable
 - It is also equipped with buck down converters so that I dont need to connect a buck down which is another external component.
 - and other common microcontroller features...
 
+## Design Notes
+- Decoupling capacitors were placed as close as I could without blocking the paths for the other pins
+- I did some research and the clock didn't have to be super super close to the MCU so right now, its about 7mm-9mm away from the MCU.
+- Following the RP2350 Documentation, pin 53 and 54 can share the same decoupling capacitor.
+
 ## PCB
 <img width="660" height="461" alt="Screenshot 2026-11-15 at 2 46 21 PM" src="https://github.com/user-attachments/assets/1bda5ef2-3ac7-4fbb-845e-68fac6aa16a8" />
 This is a render of how the PCB looks like
