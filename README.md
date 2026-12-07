@@ -25,6 +25,8 @@ PCB front layer traces
 PCB back layer traces
 
 ## Components BOM
+(Quick Note: I was looking at the total BOM and for this project, cutting down on the components would mean that I am sacrificing on the features and quality of this project.
+Even if I cut down the assembly to 2 assemblies, it would only save me around $10. I know the grant won't be able to cover fully everything, so I am willing to cover the additional costs.)
 | Part Number | Type | LCSC Part # | Provided By | Designator | Qty | Link | Total Price |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- | ---: |
 | `PH2.0-8P-LT` | Extended | `C722766` | System | CN2 | 5 | [JLCPCB Parts](https://jlcpcb.com/partdetail/C722766) | $0.3685 |
