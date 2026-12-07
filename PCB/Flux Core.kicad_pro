@@ -533,7 +533,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../3D Model/Flux Core.step",
       "svg": "",
       "vrml": ""
     },
@@ -965,7 +965,7 @@
         "uuid": "4b516bb7-bdca-4c1d-b247-e2d984192b97"
       }
     ],
-    "used_designators": "#PWR15-16,#PWR45,#PWR50-52,C24,CN2,CN4,J3-6,L3,R10-11,R13,U1",
+    "used_designators": "#PWR15-18,#PWR45,#PWR50-52,C5-6,C16,C23-24,CN2,CN4,D2,J3-6,L1,L3,R10-11,R13,U1",
     "variants": []
   },
   "sheets": [
