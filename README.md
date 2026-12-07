@@ -3,7 +3,7 @@
 
 The goal of this is supposed to make making robots easier. I love to build robots and I realised they often use the same components across multiple different PCBs. These includes Buck-Down Converters, Microcontrollers, Motor drivers.
 
-These PCBs require me to connect them via jumper wires which are very unreliable connections. Hence, this PCB combines the most common components into one PCB. However, the motor driver will be a seperate PCB in another project connected via PH2.0 Connectors (more reliable than normal jumper wires)
+These separate PCBs require me to connect them via jumper wires which are very unreliable connections. Hence, this PCB combines the most common components into one PCB. However, the motor driver will be a seperate PCB in another project connected via PH2.0 Connectors (more reliable than normal jumper wires)
 
 ## Features
 - This PCB features a single LED to indicate power
@@ -12,6 +12,7 @@ These PCBs require me to connect them via jumper wires which are very unreliable
 - It includes a reset button and BOOT button
 - The PCB has a USBC port for code upload.
 - It is also equipped with buck down converters so that I dont need to connect a buck down which is another external component.
+- XT60 and XT30 connectors for connecting high-voltage and current batteries
 - and other common microcontroller features...
 
 ## Design Notes
@@ -20,15 +21,16 @@ These PCBs require me to connect them via jumper wires which are very unreliable
 - Following the RP2350 Documentation, pin 53 and 54 can share the same decoupling capacitor.
 
 ## PCB
-<img width="660" height="461" alt="Screenshot 2026-11-15 at 2 46 21 PM" src="https://github.com/user-attachments/assets/1bda5ef2-3ac7-4fbb-845e-68fac6aa16a8" />
+<img width="828" height="601" alt="Screenshot 2026-12-07 at 5 34 22 PM" src="https://github.com/user-attachments/assets/8a35e919-e6b5-4c16-b9d3-94b7a6ff8017" />
 This is a render of how the PCB looks like
-<img width="894" height="608" alt="Screenshot 2026-11-15 at 2 47 21 PM" src="https://github.com/user-attachments/assets/4df55c0e-fbba-4837-9f3b-dc4d7476dcd8" />
+<img width="952" height="642" alt="Screenshot 2026-12-07 at 5 34 38 PM" src="https://github.com/user-attachments/assets/02c4125b-402b-4b1f-b316-41233154f54f" />
 This is the schematic
-<img width="629" height="507" alt="Screenshot 2026-11-15 at 2 47 51 PM" src="https://github.com/user-attachments/assets/9df5cfda-49d2-434c-a404-484a36a24fac" />
+<img width="799" height="646" alt="Screenshot 2026-12-07 at 5 34 55 PM" src="https://github.com/user-attachments/assets/cb2968d1-7a43-4583-8089-fc5d939fbcc2" />
 PCB front layer traces
-<img width="684" height="522" alt="Screenshot 2026-11-15 at 2 47 46 PM" src="https://github.com/user-attachments/assets/a1a45d8f-d308-4434-bba9-f80bf24fcaf8" />
+<img width="780" height="631" alt="Screenshot 2026-12-07 at 5 35 04 PM" src="https://github.com/user-attachments/assets/95212de9-82b4-4e9a-ab35-03e3a2bd448a" />
 PCB back layer traces
-
+<img width="150" height="123" alt="Screenshot 2026-12-07 at 5 36 23 PM" src="https://github.com/user-attachments/assets/4040820d-ac55-403c-b9eb-6ce0c8955d78" />
+Fun little easter egg
 ## Components BOM
 (Quick Note: I was looking at the total BOM and for this project, cutting down on the components would mean that I am sacrificing on the features and quality of this project.
 Even if I cut down the assembly to 2 assemblies, it would only save me around $10. I know the grant won't be able to cover fully everything, so I am willing to cover the additional costs.)
